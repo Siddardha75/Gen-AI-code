@@ -3,4 +3,7 @@ LCEL :-     (Langchain Expression Language)
 ---------
 
 
+Parser is used convert string into dictionary so that we can access
 
+with the help of invoke , we can pass single input
+with the help of batch  , we can pass multiple inputs
